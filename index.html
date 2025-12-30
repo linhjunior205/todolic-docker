@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRANCANHLINH_29212349955</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>✅ Todo List</h1>
+        <div class="sub">Thêm việc cần làm, đánh dấu hoàn thành, lưu tự động.</div>
+      </div>
+      <button class="secondary" id="clearDoneBtn" title="Xóa các việc đã hoàn thành">Xóa đã xong</button>
+    </header>
+
+    <div class="row">
+      <input id="todoInput" type="text" placeholder="Nhập việc cần làm... (Enter để thêm)" autocomplete="off" />
+      <button id="addBtn">Thêm</button>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="pill active" data-filter="all">Tất cả</button>
+        <button class="pill" data-filter="active">Chưa xong</button>
+        <button class="pill" data-filter="done">Đã xong</button>
+      </div>
+      <button class="secondary" id="clearAllBtn" title="Xóa toàn bộ danh sách">Xóa tất cả</button>
+    </div>
+
+    <ul class="list" id="list"></ul>
+    <div class="empty" id="empty" style="display:none;">Chưa có việc nào. Hãy thêm một việc nhé 🙂</div>
+
+    <footer>
+      <div><span id="count"></span></div>
+      <div>Mẹo: <span class="kbd">Enter</span> để thêm • <span class="kbd">Double click</span> để sửa</div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
